@@ -4,7 +4,7 @@ import Footer from './Components/CustomerComponents/FooterCustomer';
 import Home from './pages/customerpages/HomeCustomer';
 import './App.css';
 
-// --- 1. LAYOUT CHO KHÁCH ) ---
+// --- LAYOUT CHO KHÁCH ---
 const CustomerLayout = () => (
   <div id="customer-wrapper">
     <Navbar /> 

@@ -1,6 +1,5 @@
 import React from 'react';
 import './FooterCustomer.css';
-// Import logo nếu ông để trong thư mục assets
 import logoImg from "/src/assets/anh/footerlogo.png";
 const FooterCustomer = () => {
     return (
@@ -8,8 +7,6 @@ const FooterCustomer = () => {
             <div className="cuoit">
                 {/* Cột 1 */}
                 <div className="cot cot1">
-                    {/* Nếu ông để ảnh trong public thì dùng src="/anh/logo..." 
-                        Nếu để trong assets thì dùng {logoFooter} */}
                     <img src={logoImg} alt="Logo Luxury" />
 
                     <p className="icon-f"><i className="fas fa-mobile"></i> (+84) 352 234 487</p>

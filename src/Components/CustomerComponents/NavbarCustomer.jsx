@@ -8,21 +8,18 @@ const Navbar = () => {
   const hienra = (val) => {
       setIsMenuOpen(!isMenuOpen);
       console.log("Tham số truyền vào:", val); // Giữ lại cái 'b' nếu ông cần dùng logic khác
-    };
+    };  
   return (
     <>
       <header>
-        {/* Phần dải thông báo */}
         <div className="giaohang">
           <span id="giao">Giao hàng miễn phí cho đơn trên 10.000.000đ</span>
           <span id="inf">inf@luxelum.global</span>
         </div>
 
-        {/* Phần Thanh Logo & Menu */}
         <div className="thanhlogo">
           <div className="logo anh">
             <a href="#">
-              {/* Chú ý: Đường dẫn ảnh phải để trong thư mục public hoặc import vào */}
               <img src={logoImg} alt="Logo" /> 
             </a>
           </div>
@@ -42,7 +39,6 @@ const Navbar = () => {
             </div>
           </div>
 
-          {/* Ô tìm kiếm */}
           <div className="search logo">
             <input type="text" className="timkiem" placeholder="Nhập sản phẩm cần tìm kiếm" />
             <button className="nut-tim-kiem">
@@ -50,7 +46,6 @@ const Navbar = () => {
             </button>
           </div>
 
-          {/* Các icon tiện ích */}
           <div className="logo muc-khac">
             <div className="icon-muc taikhoan">
               <i className="far fa-user"></i>
