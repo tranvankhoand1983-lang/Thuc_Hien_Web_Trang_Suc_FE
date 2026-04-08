@@ -6,12 +6,9 @@
     font-family:'Times New Roman', Times, serif;
 }
 
-/* Lưu ý: Trong React, thường mình không set background cho body ở file component 
-   nhưng nếu bạn muốn giữ, tôi đã sửa đường dẫn ảnh khớp với assets */
 body{
     width:100%;
     overflow-x: hidden;
-    /* Nhảy ra khỏi components -> vào assets/anh */
     background-image: url('../../../assets/anh/nuoc.jpg');
     background-attachment: fixed;
     background-size: cover;
@@ -71,6 +68,7 @@ header button, i{
     height:100px;
 }
 .dmsp-cha{
+    width:20% !important;
     display: flex;
     margin-left: 1%;
     border-color: rgba(212, 201, 201, 0.16);
@@ -353,8 +351,8 @@ a{
     }
      
     .menu-an {
-        display: flex !important; /* Dùng flex để căn giữa cái icon 3 gạch */
-        position: fixed; /* Chuyển sang fixed để nó luôn đi theo màn hình */
+        display: flex !important; 
+        position: fixed; 
         padding-top: 6px;
         top:0%;
         margin-top: 5px;
@@ -454,8 +452,8 @@ a{
     }
      
     .menu-an {
-        display: flex !important; /* Dùng flex để căn giữa cái icon 3 gạch */
-        position: fixed; /* Chuyển sang fixed để nó luôn đi theo màn hình */
+        display: flex !important; 
+        position: fixed; 
         padding-top: 6px;
         top:0%;
         margin-top: 5px;
